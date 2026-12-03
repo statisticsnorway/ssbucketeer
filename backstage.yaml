@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dapla-lab-ssbucketeer
+  title: SSBucketeer
+  description: |
+    Annotation-based Kubernetes controller that mounts GCS buckets into Dapla Lab services using gcsfuse
+  tags:
+    - go
+    - kubebuilder
+  annotations:
+    github.com/project-slug: statisticsnorway/ssbucketeer
+spec:
+  type: service
+  owner: dapla-skyinfra-developers
+  lifecycle: production
+  system: dapla-lab
